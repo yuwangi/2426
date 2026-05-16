@@ -1,0 +1,73 @@
+:root {
+  /* 现代配色的核心变量，兼容 Aura 主题 */
+  --primary-color: #6366f1;
+  --primary-color-rgb: 99, 102, 241;
+  --primary-color-text: #ffffff;
+  
+  --surface-ground: #f8fafc;
+  --surface-section: #ffffff;
+  --surface-card: #ffffff;
+  --surface-hover: #f1f5f9;
+  --surface-border: #e2e8f0;
+  
+  --text-color: #1e293b;
+  --text-color-secondary: #64748b;
+
+  --red-100: #fee2e2;
+  --red-400: #f87171;
+  --red-500: #ef4444;
+  --red-500-rgb: 239, 68, 68;
+  --red-600: #dc2626;
+
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 深色模式变量 */
+:root.my-app-dark {
+  --primary-color: #818cf8;
+  --primary-color-rgb: 129, 140, 248;
+  --primary-color-text: #1e1e1e;
+  
+  --surface-ground: #0f172a;
+  --surface-section: #1e293b;
+  --surface-card: #1e293b;
+  --surface-hover: #334155;
+  --surface-border: #334155;
+  
+  --text-color: #f8fafc;
+  --text-color-secondary: #94a3b8;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--surface-ground);
+  color: var(--text-color);
+  overflow: hidden; /* 防止出现外层滚动条 */
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+/* 覆盖一些默认滚动条样式以得到更好的视觉体验 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-border); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-color-secondary); 
+}
